@@ -11,7 +11,7 @@
     "en": "Nose first, leather vest and the smile of someone who just happened to be passing by. Fygmo has his eye on the cheese, the honey and the grapes of the Moscatel Farm, and never really gets away with it. Grab $FYGMO before YoshiCat and Chizo get there first."
   },
   "contract": "0x1890Bc0684D524C66453d2578819fBe8c7346d55",
-  "buy_url": "https://app.uniswap.org/explore/pools/worldchain/0x3b345cC3c776ab8e3437159324307dc98375Dd7f?utm_source=share-pool&utm_medium=mobile",
+  "buy_url": "https://app.uniswap.org/swap?chain=worldchain&inputCurrency=ETH&outputCurrency=0x1890Bc0684D524C66453d2578819fBe8c7346d55",
   "uniswap_url": "https://app.uniswap.org/explore/pools/worldchain/0x3b345cC3c776ab8e3437159324307dc98375Dd7f?utm_source=share-pool&utm_medium=mobile",
   "uniswap_label": "pool",
   "chart_url": "https://un.defined.fi/worldchain/0x3b345cc3c776ab8e3437159324307dc98375dd7f?quoteToken=token0&cache=d23b1",
@@ -95,7 +95,7 @@
       "key": "world",
       "label": "World Chain",
       "contract": "0x1890Bc0684D524C66453d2578819fBe8c7346d55",
-      "buy_url": "https://app.uniswap.org/explore/pools/worldchain/0x3b345cC3c776ab8e3437159324307dc98375Dd7f?utm_source=share-pool&utm_medium=mobile",
+      "buy_url": "https://app.uniswap.org/swap?chain=worldchain&inputCurrency=ETH&outputCurrency=0x1890Bc0684D524C66453d2578819fBe8c7346d55",
       "uniswap_url": "https://app.uniswap.org/explore/pools/worldchain/0x3b345cC3c776ab8e3437159324307dc98375Dd7f?utm_source=share-pool&utm_medium=mobile",
       "uniswap_label": "pool",
       "chart_url": "https://un.defined.fi/worldchain/0x3b345cc3c776ab8e3437159324307dc98375dd7f?quoteToken=token0&cache=d23b1"
@@ -104,7 +104,7 @@
       "key": "base",
       "label": "Base",
       "contract": "0x19F1Dd5eeA3629570205d5c5EB1D8fF8e4976b07",
-      "buy_url": "https://app.uniswap.org/explore/pools/base/0xE4A066B46BbaB6CAa9ec315C7e5F59d1eCC15ed7?utm_source=share-pool&utm_medium=mobile",
+      "buy_url": "https://app.uniswap.org/swap?chain=base&inputCurrency=ETH&outputCurrency=0x19F1Dd5eeA3629570205d5c5EB1D8fF8e4976b07",
       "uniswap_url": "https://app.uniswap.org/explore/pools/base/0xE4A066B46BbaB6CAa9ec315C7e5F59d1eCC15ed7?utm_source=share-pool&utm_medium=mobile",
       "uniswap_label": "pool",
       "chart_url": "https://un.defined.fi/base/0x86a55b1fc237181eb8682a414a35ae6af633d77d?quoteToken=token0&cache=635dd",
