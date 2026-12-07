@@ -63,5 +63,30 @@
       "Discord",
       "https://discord.gg/EUCR9fTBNT"
     ]
-  ]
+  ],
+  "about": {
+    "title": {
+      "pt": "Sobre o Fygmo",
+      "en": "About Fygmo"
+    },
+    "text": {
+      "pt": [
+        "O Fygmo faz parte do universo da Quinta do Moscatel, onde o Yoshi_Cat e a sua gente vivem as suas aventuras entre as vinhas de Setúbal.",
+        "Quer conhecer a história toda? Abre o Livro da Quinta."
+      ],
+      "en": [
+        "Fygmo is part of the Moscatel Farm universe, where Yoshi_Cat and his gang live their adventures among the vineyards of Setúbal.",
+        "Want the whole story? Open the Farm Book."
+      ]
+    },
+    "links": [
+      {
+        "label": {
+          "pt": "📖 O Livro da Quinta",
+          "en": "📖 The Farm Book"
+        },
+        "url": "https://quinta-yoshicat.github.io/livro-da-quinta/"
+      }
+    ]
+  }
 }
