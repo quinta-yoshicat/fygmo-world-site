@@ -2,13 +2,13 @@
   "name": "Fygmo",
   "ticker": "$FYGMO",
   "subtitle": {
-    "pt": "O Porco Mais Procurado da Quinta de Setúbal",
-    "en": "The Most Wanted Pig of the Setúbal Farm"
+    "pt": "O Porco Ladrão Mais Cómico da Quinta de Setúbal",
+    "en": "The Funniest Thieving Pig of the Setúbal Farm"
   },
   "og_desc": "Fygmo ($FYGMO): o porco mais procurado da Quinta de Setúbal, na World Chain. · The most wanted pig of the Setúbal farm, on World Chain.",
   "blurb": {
-    "pt": "Colete de cabedal, lenço azul e um sorriso de quem nunca fez nada de mal. O Fygmo anda à solta pela World Chain e jura que é inocente. Junta-te ao bando e apanha o $FYGMO antes que o Yoshi_Cat chegue primeiro.",
-    "en": "Leather vest, blue bandana and the smile of someone who never did anything wrong. Fygmo is on the loose on World Chain and swears he is innocent. Join the gang and grab $FYGMO before Yoshi_Cat gets there first."
+    "pt": "Nariz sempre à frente, colete de cabedal e um sorriso de quem passava por acaso. O Fygmo anda de olho no queijo, no mel e nas uvas da Quinta do Moscatel, e nunca se safa de verdade. Apanha o $FYGMO antes que o YoshiCat e o Chizo cheguem primeiro.",
+    "en": "Nose first, leather vest and the smile of someone who just happened to be passing by. Fygmo has his eye on the cheese, the honey and the grapes of the Moscatel Farm, and never really gets away with it. Grab $FYGMO before YoshiCat and Chizo get there first."
   },
   "contract": "0x1890Bc0684D524C66453d2578819fBe8c7346d55",
   "buy_url": "https://app.uniswap.org/explore/pools/worldchain/0x3b345cC3c776ab8e3437159324307dc98375Dd7f?utm_source=share-pool&utm_medium=mobile",
@@ -16,8 +16,8 @@
   "uniswap_label": "pool",
   "chart_url": "https://un.defined.fi/worldchain/0x3b345cc3c776ab8e3437159324307dc98375dd7f?quoteToken=token0&cache=d23b1",
   "chart_title": {
-    "pt": "O Fugitivo Anda à Solta",
-    "en": "The Fugitive Is on the Loose"
+    "pt": "O Fygmo Anda à Solta",
+    "en": "Fygmo Is on the Loose"
   },
   "how_title": {
     "pt": "Como Apanhar o Fygmo",
@@ -32,19 +32,19 @@
   },
   "lore": {
     "pt": [
-      "Dizem que o <strong>Fygmo</strong> é o porco mais simpático (e o mais procurado) de toda a Quinta de Setúbal. Colete de cabedal, lenço azul e aquele sorriso de quem nunca partiu um prato, nem uma vedação, nem uma pipa de moscatel.",
-      "Os cartazes de “Procura-se” dizem o contrário, mas o Fygmo jura que foi tudo um mal-entendido: só passou pela adega para inspecionar a qualidade das uvas.",
-      "Agora anda à solta pela World Chain. Apanha o <strong>$FYGMO</strong> antes que o Yoshi_Cat chegue primeiro."
+      "Na Quinta do Moscatel, em Setúbal, há dois porcos que nunca desistem: o <strong>Fygmo</strong> e o <strong>Fygmo II</strong>. Aparecem à noite entre as videiras, espreitam por cima do muro com ar de quem passava por acaso, e o nariz não larga o queijo e o mel da mesa.",
+      "Mas a quinta tem quem a defenda. O <strong>Yoshi_Cat</strong> não se deixa enganar, nem quando eles trocam os barris, e o Chizo, o cão de guarda, ladra “Wuf.” e põe os dois a recuar de mãos a abanar. “Hmpf… desta vez ganhaste. Amanhã voltamos!”",
+      "Agora o Fygmo anda à solta pela World Chain. Apanha o <strong>$FYGMO</strong> e fica do lado de quem ri com ele (e dele)."
     ],
     "en": [
-      "Rumour has it that <strong>Fygmo</strong> is the friendliest (and most wanted) pig on the whole Setúbal farm. Leather vest, blue bandana and the smile of someone who never broke a plate, a fence or a barrel of moscatel.",
-      "The “Wanted” posters say otherwise, but Fygmo swears it was all a misunderstanding: he only dropped by the cellar to inspect the quality of the grapes.",
-      "Now he is on the loose on World Chain. Grab <strong>$FYGMO</strong> before Yoshi_Cat gets there first."
+      "On the Moscatel Farm in Setúbal there are two pigs who never give up: <strong>Fygmo</strong> and <strong>Fygmo II</strong>. They show up at night among the vines and peek over the wall as if they were just passing by, but their noses never leave the cheese and honey on the table.",
+      "But the farm has its defenders. <strong>Yoshi_Cat</strong> is not fooled, not even when they swap the barrels, and Chizo, the guard dog, barks “Woof.” and sends them both off empty-handed. “Hmpf… you won this time. We'll be back tomorrow!”",
+      "Now Fygmo is on the loose on World Chain. Grab <strong>$FYGMO</strong> and stay on the side of those who laugh with him (and at him)."
     ]
   },
   "footer_note": {
-    "pt": "O Porco Mais Procurado da Quinta",
-    "en": "The Most Wanted Pig of the Farm"
+    "pt": "O Porco Ladrão Mais Cómico da Quinta",
+    "en": "The Funniest Thieving Pig of the Farm"
   },
   "socials": [
     [
@@ -71,11 +71,11 @@
     },
     "text": {
       "pt": [
-        "O Fygmo faz parte do universo da Quinta do Moscatel, onde o Yoshi_Cat e a sua gente vivem as suas aventuras entre as vinhas de Setúbal.",
+        "O Fygmo e o Fygmo II são os porcos ladrões e cómicos da Quinta do Moscatel, o jogo do YoshiCat para o Telegram, onde o gato devolve a vida à quinta de Setúbal com a ajuda do cão Chizo.",
         "Quer conhecer a história toda? Abre o Livro da Quinta."
       ],
       "en": [
-        "Fygmo is part of the Moscatel Farm universe, where Yoshi_Cat and his gang live their adventures among the vineyards of Setúbal.",
+        "Fygmo and Fygmo II are the comic thieving pigs of the Moscatel Farm, YoshiCat's game for Telegram, where the cat brings the Setúbal farm back to life with the help of Chizo the dog.",
         "Want the whole story? Open the Farm Book."
       ]
     },
